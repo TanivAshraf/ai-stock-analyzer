@@ -1,165 +1,90 @@
 {
-    "last_updated": "2026-11-28T03:38:56.921366+00:00",
+    "last_updated": "2026-12-01T10:17:43.177078+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 358.54,
-            "price_change": 2.96,
-            "price_change_percent": 0.83,
+            "current_price": 354.0,
+            "price_change": -4.54,
+            "price_change_percent": -1.27,
             "sentiment": "Bullish",
-            "confidence": 0.82,
+            "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL maintains a strong upward trend, closing at a multi-week high of $358.54 with a bullish SMA configuration (20-day at $349.04 vs 50-day at $343.27) and healthy RSI momentum at 66.3. Positive U.S. GDP growth data provides additional macroeconomic tailwinds to sustain price action into higher resistance levels.",
+            "reasoning": "AAPL maintains a solid uptrend profile with price trading above both the 20-day ($349.52) and 50-day ($343.64) SMAs alongside a balanced 14-day RSI of 53.8. Despite noise surrounding legal countersuits from OpenAI, sustained buying pressure off November lows supports near-term technical strength.",
             "predicted_range": [
-                354.5,
-                362.5
+                350.5,
+                358.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$351.50 - $359.50",
-                "todays_actual_price": "$358.54",
-                "hit": true
+                "yesterdays_predicted_range": "$354.50 - $362.50",
+                "todays_actual_price": "$354.00",
+                "hit": false
             }
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 150.49,
-            "price_change": 1.19,
-            "price_change_percent": 0.8,
+            "current_price": 152.55,
+            "price_change": 2.06,
+            "price_change_percent": 1.37,
             "sentiment": "Bearish",
-            "confidence": 0.72,
+            "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "NVDA remains in a pronounced technical downtrend trading well below its 20-day and 50-day moving averages alongside extreme 138.3% annualized volatility. While an RSI of 35.8 indicates the stock is nearing oversold territory, ongoing negative headline sentiment and heavy selling volume point to sustained downside pressure.",
+            "reasoning": "NVDA remains heavily suppressed below its 20-day SMA ($166.71) and 50-day SMA ($200.88) following severe November selling, reflecting strong bearish technical momentum despite stabilizing near $152.55. Extremely high annualized volatility (138.2%) and impending congressional testimony from CEO Jensen Huang point to continued erratic price swings within a prevailing downtrend.",
             "predicted_range": [
-                142.5,
-                158.0
+                143.5,
+                161.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$138.50 - $157.50",
-                "todays_actual_price": "$150.49",
+                "yesterdays_predicted_range": "$142.50 - $158.00",
+                "todays_actual_price": "$152.55",
                 "hit": true
             }
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": 492.85,
-            "price_change": 2.92,
-            "price_change_percent": 0.6,
-            "sentiment": "Bearish",
-            "confidence": 0.75,
+            "current_price": 487.2,
+            "price_change": -5.65,
+            "price_change_percent": -1.15,
+            "sentiment": "Bullish",
+            "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "MSFT exhibits strong downward momentum, dropping below both its 20-day and 50-day SMAs with the 14-day RSI approaching oversold territory at 32.4. Compounding the technical breakdown, news of a critical 24-hour global outage 'Code Red' and broader weakness across mega-cap tech sectors continue to weigh on investor sentiment.",
+            "reasoning": "With the 14-day RSI dropping into deeply oversold territory at 20.2, MSFT is primed for a tactical mean-reversion bounce despite recent broader tech sector headwinds. Strong underlying fundamentals, highlighted by solid cash flow generation, provide a reliable floor around recent support near $485.",
             "predicted_range": [
-                483.5,
-                501.0
+                479.5,
+                497.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$481.50 - $497.00",
-                "todays_actual_price": "$492.85",
+                "yesterdays_predicted_range": "$483.50 - $501.00",
+                "todays_actual_price": "$487.20",
                 "hit": true
             }
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": 322.96,
-            "price_change": 6.22,
-            "price_change_percent": 1.96,
-            "sentiment": "Bearish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan remains under technical pressure, trading well below its 20-day ($332.63) and 50-day ($334.40) moving averages despite a low-volume rebound to $322.96. Recent leadership changes and market retreat headlines maintain market uncertainty alongside an elevated 32.3% annualized volatility.",
-            "predicted_range": [
-                316.5,
-                327.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$310.50 - $321.50",
-                "todays_actual_price": "$322.96",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": 275.51,
-            "price_change": 1.57,
-            "price_change_percent": 0.57,
-            "sentiment": "Bullish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JNJ continues to display a healthy bullish structure with its 20-day SMA ($274.58) positioned above the 50-day SMA ($266.68) and price recovering key short-term moving averages. A neutral 14-day RSI of 50.7 leaves room for further upside as broad market futures rebound strongly.",
-            "predicted_range": [
-                272.5,
-                278.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$270.50 - $278.00",
-                "todays_actual_price": "$275.51",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "current_price": 160.18,
-            "price_change": 2.1,
-            "price_change_percent": 1.33,
-            "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "XOM remains entrenched in a medium-term downtrend, trading below both its 20-day SMA ($165.81) and 50-day SMA ($167.91) despite recent consolidation around $160. Although balance sheet cleanup efforts provide long-term fundamental support, an RSI of 41.2 indicates persistent weakness in technical momentum.",
-            "predicted_range": [
-                157.4,
-                162.8
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$155.20 - $160.80",
-                "todays_actual_price": "$160.18",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "current_price": 728.32,
-            "price_change": 11.62,
-            "price_change_percent": 1.62,
-            "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "SPY trades below both its 20-day ($738.28) and 50-day ($757.20) SMAs following a sharp distribution phase, indicating a dominant downward trend despite a low-volume relief rally. With annualized volatility elevated at 32.4% and neutral RSI momentum, the index faces strong technical resistance near the 20-day moving average.",
-            "predicted_range": [
-                715.5,
-                736.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$705.00 - $726.00",
-                "todays_actual_price": "$728.32",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": 400.0,
-            "price_change": 19.86,
-            "price_change_percent": 5.22,
-            "sentiment": "Bullish",
-            "confidence": 0.75,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "TSLA has pushed back up to the $400 threshold with strong momentum, backed by a 20-day SMA trading above the 50-day SMA and an RSI of 62.8. Catalyst support from an 84% surge in European sales alongside major SpaceX merger rumors provides strong tailwinds for further upside.",
-            "predicted_range": [
-                388.5,
-                414.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$368.50 - $394.00",
-                "todays_actual_price": "$400.00",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         }
     ]
 }
