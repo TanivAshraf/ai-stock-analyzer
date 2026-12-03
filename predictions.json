@@ -1,97 +1,30 @@
 {
-    "last_updated": "2026-12-02T17:07:10.191654+00:00",
+    "last_updated": "2026-12-03T21:15:48.512784+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 351.04,
-            "price_change": -0.15,
-            "price_change_percent": -0.04,
-            "sentiment": "Neutral",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL is consolidating around its 20-day SMA of $351.14 with a neutral RSI of 44.6, indicating balanced near-term supply and demand above its 50-day SMA. News of Michael Burry's short position and OpenAI litigation creates headline drag, offsetting broader market end-of-year tailwinds.",
-            "predicted_range": [
-                346.5,
-                356.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$350.50 - $358.50",
-                "todays_actual_price": "$351.04",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 151.8,
-            "price_change": -4.87,
-            "price_change_percent": -3.11,
-            "sentiment": "Bearish",
-            "confidence": 0.65,
-            "primary_driver": "Regulatory",
-            "reasoning": "NVDA remains in a clear technical downtrend below both its 20-day ($161.70) and 50-day ($197.93) SMAs, accompanied by extreme 138.5% annualized volatility. Heightened regulatory scrutiny around CEO Jensen Huang's Congressional testimony and revenue booking reports continues to weigh heavily on investor sentiment despite strategic partnerships.",
-            "predicted_range": [
-                144.5,
-                158.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$143.50 - $161.50",
-                "todays_actual_price": "$151.80",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": 472.18,
-            "price_change": -3.28,
-            "price_change_percent": -0.69,
-            "sentiment": "Bullish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "MSFT has entered deeply oversold territory with a 14-day RSI of 22.3 after dropping to $472.18, signaling a high-probability setup for a tactical mean-reversion bounce. Although competitive pressures from Amazon cloud announcements weigh on near-term sentiment, strong cash flow conversion fundamentals provide strong downside support.",
-            "predicted_range": [
-                465.0,
-                483.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$479.50 - $497.50",
-                "todays_actual_price": "$472.18",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": 326.17,
-            "price_change": 2.06,
-            "price_change_percent": 0.64,
-            "sentiment": "Bearish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan Chase remains in a short-term downtrend with its 20-day SMA positioned below the 50-day SMA and RSI at 35.0 indicating subdued buyer demand. Although price action has bounced off the recent $310 support level, persistent technical resistance and headline headwinds from notable short positions keep risk tilted to the downside.",
-            "predicted_range": [
-                321.0,
-                331.0
-            ],
-            "accuracy_check": null
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": 269.25,
-            "price_change": 3.44,
-            "price_change_percent": 1.29,
-            "sentiment": "Neutral",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JNJ is attempting to stabilize near its 50-day moving average ($266.71) following a pullback from November highs, with an RSI of 40.7 indicating near-oversold conditions. Positive clinical pipeline updates in oncology provide a modest catalyst, though price remains capped below the 20-day SMA ($274.59) in the short term.",
-            "predicted_range": [
-                265.5,
-                273.5
-            ],
-            "accuracy_check": null
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "XOM",
@@ -106,18 +39,7 @@
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": 422.23,
-            "price_change": -2.23,
-            "price_change_percent": -0.53,
-            "sentiment": "Bullish",
-            "confidence": 0.82,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "TSLA has exhibited strong upside momentum, rallying over 20% from recent lows to trade well above its 20-day and 50-day moving averages, propelled by SpaceX partnership speculation. With a 14-day RSI of 60.0 indicating healthy momentum without being overbought, the technical structure supports further near-term continuation.",
-            "predicted_range": [
-                412.0,
-                434.0
-            ],
-            "accuracy_check": null
+            "error": "Data or prediction pipeline failure for this session."
         }
     ]
 }
