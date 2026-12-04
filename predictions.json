@@ -1,15 +1,37 @@
 {
-    "last_updated": "2026-12-03T21:15:48.512784+00:00",
+    "last_updated": "2026-12-04T10:52:10.475118+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 346.85,
+            "price_change": -4.1,
+            "price_change_percent": -1.17,
+            "sentiment": "Neutral",
+            "confidence": 0.65,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "AAPL has experienced a short-term pullback to $346.85, breaking below its 20-day SMA of $351.02 and approaching key support near the 50-day SMA of $344.32. With a 14-day RSI of 40.8 reflecting cooling momentum, the stock is expected to consolidate near these technical levels despite positive long-term product integration catalysts.",
+            "predicted_range": [
+                342.5,
+                351.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 150.57,
+            "price_change": -1.15,
+            "price_change_percent": -0.76,
+            "sentiment": "Bearish",
+            "confidence": 0.72,
+            "primary_driver": "Regulatory",
+            "reasoning": "NVDA remains in a downtrend trading below both its 20-day ($158.99) and 50-day ($196.12) SMAs amidst extreme 138.3% annualized volatility. Escalating regulatory scrutiny regarding China sales controversy and congressional scrutiny continue to weigh heavily on investor sentiment.",
+            "predicted_range": [
+                143.5,
+                156.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "MSFT",
