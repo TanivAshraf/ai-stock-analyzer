@@ -1,42 +1,61 @@
 {
-    "last_updated": "2026-12-04T10:52:10.475118+00:00",
+    "last_updated": "2026-12-05T03:13:46.095153+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 346.85,
-            "price_change": -4.1,
-            "price_change_percent": -1.17,
-            "sentiment": "Neutral",
+            "current_price": 345.87,
+            "price_change": -0.98,
+            "price_change_percent": -0.28,
+            "sentiment": "Bearish",
             "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL has experienced a short-term pullback to $346.85, breaking below its 20-day SMA of $351.02 and approaching key support near the 50-day SMA of $344.32. With a 14-day RSI of 40.8 reflecting cooling momentum, the stock is expected to consolidate near these technical levels despite positive long-term product integration catalysts.",
+            "reasoning": "AAPL is experiencing short-term momentum weakness, retreating across five consecutive sessions down to $345.87 and testing support near its 50-day SMA of $344.52 with an RSI of 38.0. While product initiatives around AI integration offer long-term optimism, immediate technicals favor continued downside pressure towards the 50-day moving average.",
             "predicted_range": [
                 342.5,
-                351.5
+                349.0
             ],
-            "accuracy_check": null
+            "accuracy_check": {
+                "yesterdays_predicted_range": "$342.50 - $351.50",
+                "todays_actual_price": "$345.87",
+                "hit": true
+            }
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 150.57,
-            "price_change": -1.15,
-            "price_change_percent": -0.76,
+            "current_price": 138.81,
+            "price_change": -11.76,
+            "price_change_percent": -7.81,
             "sentiment": "Bearish",
-            "confidence": 0.72,
+            "confidence": 0.78,
             "primary_driver": "Regulatory",
-            "reasoning": "NVDA remains in a downtrend trading below both its 20-day ($158.99) and 50-day ($196.12) SMAs amidst extreme 138.3% annualized volatility. Escalating regulatory scrutiny regarding China sales controversy and congressional scrutiny continue to weigh heavily on investor sentiment.",
+            "reasoning": "Heightened regulatory pressure from CEO Jensen Huang's congressional testimony sparked a sharp 7.8% decline on elevated volume in the latest session. Technical indicators confirm strong downside momentum, with the 20-day SMA well below the 50-day SMA amidst extreme 137.3% annualized volatility.",
             "predicted_range": [
-                143.5,
-                156.5
+                130.5,
+                145.2
             ],
-            "accuracy_check": null
+            "accuracy_check": {
+                "yesterdays_predicted_range": "$143.50 - $156.50",
+                "todays_actual_price": "$138.81",
+                "hit": false
+            }
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 450.0,
+            "price_change": -17.11,
+            "price_change_percent": -3.66,
+            "sentiment": "Bearish",
+            "confidence": 0.75,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "Microsoft is in a steep decline, closing at $450.00 alongside a severely oversold 14-day RSI of 16.3 following news of encryption fears impacting Big Tech. Although the deeply oversold technicals suggest a potential relief bounce, the strong downward momentum and negative news flow favor continued short-term pressure.",
+            "predicted_range": [
+                439.5,
+                458.0
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "JPM",
@@ -46,12 +65,34 @@
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 268.29,
+            "price_change": 3.91,
+            "price_change_percent": 1.48,
+            "sentiment": "Bullish",
+            "confidence": 0.68,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "JNJ is stabilizing near its 50-day SMA support ($266.58) with a 14-day RSI of 34.7 signaling near-oversold conditions primed for a mean-reversion bounce. Positive oncology clinical trial data and broader market risk-on sentiment further support a short-term recovery.",
+            "predicted_range": [
+                265.5,
+                272.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 162.3,
+            "price_change": 0.93,
+            "price_change_percent": 0.58,
+            "sentiment": "Neutral",
+            "confidence": 0.65,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "XOM is consolidating near its 20-day SMA ($162.66) following a steep drop from October highs, supported by a near-oversold RSI of 35.3. Mixed news surrounding balance sheet improvements and long-term growth concerns points toward near-term range-bound price action.",
+            "predicted_range": [
+                159.8,
+                164.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "SPY",
