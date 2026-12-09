@@ -570,3 +570,11 @@ date,symbol,actual_price,price_change,price_change_percent,ai_sentiment_for_tomo
 2026-12-05,JNJ,268.29,3.91,1.4789,Bullish,0.68,Technical Momentum,265.5,272.5,N/A,
 2026-12-05,XOM,162.3,0.93,0.5763,Neutral,0.65,Technical Momentum,159.8,164.5,N/A,
 2026-12-08,NVDA,130.87,-7.94,-5.7201,Bearish,0.78,Technical Momentum,123.5,136.0,$130.50 - $145.20,True
+2026-12-09,AAPL,354.05,4.59,1.3135,Bullish,0.68,Technical Momentum,350.5,357.5,N/A,
+2026-12-09,NVDA,129.86,-1.01,-0.7718,Bearish,0.85,Regulatory,122.5,134.5,$123.50 - $136.00,True
+2026-12-09,MSFT,476.88,18.31,3.9928,Bearish,0.75,Product/Technology,465.0,486.5,N/A,
+2026-12-09,JPM,311.53,-3.25,-1.0325,Bearish,0.73,Technical Momentum,307.5,315.0,N/A,
+2026-12-09,JNJ,267.84,-0.07,-0.0261,Neutral,0.65,Technical Momentum,264.5,271.5,N/A,
+2026-12-09,XOM,162.74,0.59,0.3639,Neutral,0.65,Technical Momentum,160.5,164.5,N/A,
+2026-12-09,SPY,724.36,3.22,0.4465,Bearish,0.65,Technical Momentum,718.5,730.0,N/A,
+2026-12-09,TSLA,364.7,-3.42,-0.929,Bearish,0.85,Earnings/Financials,350.0,375.0,N/A,
