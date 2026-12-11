@@ -1,164 +1,164 @@
 {
-    "last_updated": "2026-12-10T10:03:50.328513+00:00",
+    "last_updated": "2026-12-11T11:15:57.586166+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 352.27,
-            "price_change": -1.78,
-            "price_change_percent": -0.5,
-            "sentiment": "Neutral",
-            "confidence": 0.65,
+            "current_price": 341.43,
+            "price_change": -10.84,
+            "price_change_percent": -3.08,
+            "sentiment": "Bearish",
+            "confidence": 0.7,
             "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL is consolidating around its 20-day SMA ($351.87) with a neutral 14-day RSI of 49.8, indicating balanced buying and selling pressure following recent pullbacks. Mixed product news regarding iPhone supply chain updates and AI commerce initiatives supports a continued sideways trade in the near term.",
+            "reasoning": "AAPL broke sharply below its 50-day SMA ($345.65) to close at $341.43 on heightened volume, exacerbated by ongoing EU regulatory fine headwinds. With a 14-day RSI of 43.1 confirming short-term momentum loss, technical indicators signal continued downside testing near-term.",
             "predicted_range": [
-                348.5,
-                356.0
+                337.5,
+                345.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$350.50 - $357.50",
-                "todays_actual_price": "$352.27",
-                "hit": true
+                "yesterdays_predicted_range": "$348.50 - $356.00",
+                "todays_actual_price": "$341.43",
+                "hit": false
             }
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 132.82,
-            "price_change": 2.96,
-            "price_change_percent": 2.28,
+            "current_price": 125.57,
+            "price_change": -7.25,
+            "price_change_percent": -5.46,
             "sentiment": "Bearish",
-            "confidence": 0.75,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "NVDA remains in a pronounced downtrend with its 20-day SMA ($149.87) well below the 50-day SMA ($188.68) following a steep drop from $200 high levels. Governance concerns surrounding 10-Q filings and ongoing legal headlines continue to cap upside attempts despite a modest bounce near the $130 level.",
+            "confidence": 0.85,
+            "primary_driver": "Regulatory",
+            "reasoning": "Nvidia faces severe selling pressure following corporate governance turbulence and regulatory warnings regarding potential material fines over Taiwan deliveries. Technical indicators confirm strong downside momentum, with the stock trading well below both its 20-day and 50-day moving averages alongside elevated volatility.",
             "predicted_range": [
-                126.5,
-                137.5
+                120.5,
+                129.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$122.50 - $134.50",
-                "todays_actual_price": "$132.82",
-                "hit": true
+                "yesterdays_predicted_range": "$126.50 - $137.50",
+                "todays_actual_price": "$125.57",
+                "hit": false
             }
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": 457.89,
-            "price_change": -18.99,
-            "price_change_percent": -3.98,
+            "current_price": 441.6,
+            "price_change": -16.29,
+            "price_change_percent": -3.56,
             "sentiment": "Bearish",
-            "confidence": 0.68,
+            "confidence": 0.75,
             "primary_driver": "Technical Momentum",
-            "reasoning": "Microsoft has suffered an 18% drawdown over the past month, with the 20-day SMA trailing well below the 50-day SMA to confirm strong downward technical momentum. Although an RSI of 31.6 indicates the stock is nearing oversold territory, elevated volatility and heavy distribution volume keep near-term sentiment firmly defensive.",
+            "reasoning": "MSFT remains in a sharp downtrend, dropping to $441.60 while sitting significantly below both its 20-day and 50-day moving averages. Headline concerns regarding AI spending profitability and regulatory risks continue to suppress buying interest, keeping downward pressure intense even as RSI approaches oversold conditions.",
             "predicted_range": [
-                447.0,
-                468.5
+                432.0,
+                450.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$465.00 - $486.50",
-                "todays_actual_price": "$457.89",
+                "yesterdays_predicted_range": "$447.00 - $468.50",
+                "todays_actual_price": "$441.60",
                 "hit": false
             }
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": 312.69,
-            "price_change": 1.16,
-            "price_change_percent": 0.37,
+            "current_price": 303.18,
+            "price_change": -9.51,
+            "price_change_percent": -3.04,
             "sentiment": "Bearish",
-            "confidence": 0.72,
+            "confidence": 0.82,
             "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan remains in a clear downtrend with its 20-day SMA ($323.91) positioned below its 50-day SMA ($331.01) alongside a weak RSI of 37.3. Negative sentiment surrounding potential dark-web data leak claims and cybersecurity expenditure concerns further pressure the stock in the short term.",
+            "reasoning": "JPMorgan exhibits sharp downward momentum, breaking below both 20-day and 50-day SMAs down to $303.18 while RSI approaches oversold territory at 33.1. Selling pressure is intensified by recent negative headlines regarding dark-web data leak claims and potential security expenditure risks.",
             "predicted_range": [
-                308.5,
-                316.2
+                297.5,
+                307.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$307.50 - $315.00",
-                "todays_actual_price": "$312.69",
-                "hit": true
+                "yesterdays_predicted_range": "$308.50 - $316.20",
+                "todays_actual_price": "$303.18",
+                "hit": false
             }
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": 266.58,
-            "price_change": -1.26,
-            "price_change_percent": -0.47,
-            "sentiment": "Bullish",
+            "current_price": 257.19,
+            "price_change": -9.39,
+            "price_change_percent": -3.52,
+            "sentiment": "Bearish",
             "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "JNJ is currently testing critical support near its 50-day SMA of $266.49 with a neutral RSI of 44.2 following a short-term consolidation. Positive clinical pipeline developments, including an FDA Fast Track designation, provide strong fundamental backing for a potential bounce off this support level.",
+            "reasoning": "JNJ experienced a sharp breakdown below both its 20-day and 50-day SMAs to $257.19, reflecting heavy technical selling pressure despite positive long-term growth guidance. With RSI at 40.4 approaching oversold conditions, short-term downward momentum is expected to persist as price seeks a firm support level.",
             "predicted_range": [
-                264.0,
-                270.5
+                253.5,
+                261.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$264.50 - $271.50",
-                "todays_actual_price": "$266.58",
-                "hit": true
+                "yesterdays_predicted_range": "$264.00 - $270.50",
+                "todays_actual_price": "$257.19",
+                "hit": false
             }
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "current_price": 163.31,
-            "price_change": 0.57,
-            "price_change_percent": 0.35,
-            "sentiment": "Bullish",
-            "confidence": 0.65,
+            "current_price": 161.01,
+            "price_change": -2.3,
+            "price_change_percent": -1.41,
+            "sentiment": "Bearish",
+            "confidence": 0.62,
             "primary_driver": "Technical Momentum",
-            "reasoning": "XOM has established a steady recovery off its November low of $156.90, supported by an RSI of 58.4 and consistent higher daily closes above its 20-day SMA. Positive news surrounding a $3 billion balance sheet deleveraging effort adds fundamental support despite long-term growth concerns.",
+            "reasoning": "XOM is trading below both its 20-day ($162.24) and 50-day ($168.26) moving averages following a pullback to $161.01, signaling persistent technical headwinds. Mixed news flow regarding balance sheet cleanup and long-term growth downgrades from Citi further limits near-term upward momentum.",
             "predicted_range": [
-                161.5,
-                165.2
+                159.2,
+                162.8
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$160.50 - $164.50",
-                "todays_actual_price": "$163.31",
-                "hit": true
+                "yesterdays_predicted_range": "$161.50 - $165.20",
+                "todays_actual_price": "$161.01",
+                "hit": false
             }
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "current_price": 724.75,
-            "price_change": 0.39,
-            "price_change_percent": 0.05,
+            "current_price": 703.5,
+            "price_change": -21.25,
+            "price_change_percent": -2.93,
             "sentiment": "Bearish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "SPY remains trapped below both its 20-day ($730.70) and 50-day ($751.28) moving averages, indicating persistent medium-term technical weakness. An RSI of 47.8 and elevated 26.5% volatility suggest lack of buying conviction as the index consolidates near recent lower bounds.",
+            "confidence": 0.75,
+            "primary_driver": "Macro/Fed",
+            "reasoning": "SPY experienced a sharp high-volume sell-off down to $703.50, trading well below its 20-day ($727.88) and 50-day ($750.09) SMAs amid a bearish moving average cross. Market sentiment remains under pressure with heightened volatility as investors de-risk ahead of key upcoming CPI inflation data.",
             "predicted_range": [
-                718.5,
-                730.5
+                692.0,
+                712.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$718.50 - $730.00",
-                "todays_actual_price": "$724.75",
-                "hit": true
+                "yesterdays_predicted_range": "$718.50 - $730.50",
+                "todays_actual_price": "$703.50",
+                "hit": false
             }
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": 349.02,
-            "price_change": -15.68,
-            "price_change_percent": -4.3,
+            "current_price": 347.87,
+            "price_change": -1.15,
+            "price_change_percent": -0.33,
             "sentiment": "Bearish",
-            "confidence": 0.82,
+            "confidence": 0.8,
             "primary_driver": "Technical Momentum",
-            "reasoning": "Tesla's stock has plunged sharply below both its 20-day and 50-day SMAs following heavy selling driven by the collapse of SpaceX merger talks. With RSI dropping to 41.5 and high annualized volatility of 72.9%, downside technical momentum dominates near-term price action.",
+            "reasoning": "Tesla is undergoing a severe short-term selloff, dropping over 18% from its December peak following the collapse of proposed Tesla-SpaceX deal talks. Trading well below both its 20-day ($386.48) and 50-day ($382.13) SMAs on heavy volume, technical momentum strongly favors continued near-term weakness.",
             "predicted_range": [
                 336.5,
-                361.0
+                358.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$350.00 - $375.00",
-                "todays_actual_price": "$349.02",
-                "hit": false
+                "yesterdays_predicted_range": "$336.50 - $361.00",
+                "todays_actual_price": "$347.87",
+                "hit": true
             }
         }
     ]
