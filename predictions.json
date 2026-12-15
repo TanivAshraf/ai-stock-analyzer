@@ -1,165 +1,45 @@
 {
-    "last_updated": "2026-12-12T11:38:03.216465+00:00",
+    "last_updated": "2026-12-15T15:51:49.298551+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 338.65,
-            "price_change": -2.78,
-            "price_change_percent": -0.81,
-            "sentiment": "Bearish",
-            "confidence": 0.73,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "Apple has recently broken down below both its 20-day ($350.36) and 50-day ($345.82) moving averages following a two-session sell-off driven by broader tech sector weakness. While macro pressures and Fed policy weigh on market sentiment, technical momentum signals short-term downside risks toward lower support levels.",
-            "predicted_range": [
-                333.5,
-                343.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$337.50 - $345.00",
-                "todays_actual_price": "$338.65",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 127.53,
-            "price_change": 1.96,
-            "price_change_percent": 1.56,
-            "sentiment": "Bearish",
-            "confidence": 0.75,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "Nvidia exhibits strong downside momentum with its 20-day SMA trading significantly below the 50-day SMA as price consolidates near recent lows around $127. High annualized volatility coupled with adverse regulatory headlines regarding federal scrutiny continues to weigh on investor sentiment despite a neutral RSI.",
-            "predicted_range": [
-                121.5,
-                132.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$120.50 - $129.50",
-                "todays_actual_price": "$127.53",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": 439.91,
-            "price_change": -1.69,
-            "price_change_percent": -0.38,
-            "sentiment": "Bearish",
-            "confidence": 0.78,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "MSFT remains in a sharp downward trend highlighted by the 20-day SMA below the 50-day SMA and sustained selling pressure pulling shares down to $439.91. Although the RSI at 32.8 signals near-oversold conditions, ongoing concerns over server vulnerabilities and CapEx spending warnings continue to suppress buyers.",
-            "predicted_range": [
-                431.5,
-                447.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$432.00 - $450.50",
-                "todays_actual_price": "$439.91",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": 302.9,
-            "price_change": -0.28,
-            "price_change_percent": -0.09,
-            "sentiment": "Bearish",
-            "confidence": 0.78,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan stock remains in a strong downtrend, with the 20-day SMA well below the 50-day SMA and price action pressing recent lows near $302.90. Headline risks regarding dark-web data leak claims and executive succession uncertainty are suppressing buying interest.",
-            "predicted_range": [
-                298.0,
-                306.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$297.50 - $307.00",
-                "todays_actual_price": "$302.90",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": 258.48,
-            "price_change": 1.29,
-            "price_change_percent": 0.5,
-            "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Earnings/Financials",
-            "reasoning": "JNJ faces near-term selling pressure after its 2027 financial forecast fell short, driving price below both its 20-day and 50-day moving averages. With RSI at 37.7 reflecting sustained downside momentum, the stock is likely to test lower support levels despite positive FDA fast-track regulatory news.",
-            "predicted_range": [
-                254.5,
-                262.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$253.50 - $261.00",
-                "todays_actual_price": "$258.48",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "current_price": 152.54,
-            "price_change": -8.47,
-            "price_change_percent": -5.26,
-            "sentiment": "Bearish",
-            "confidence": 0.75,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "XOM suffered a sharp high-volume breakdown to $152.54, pulling price well below both its 20-day and 50-day moving averages while pushing the RSI down to 34.6. Heightened concerns over multi-year oil supply gluts and weak macro expectations are reinforcing strong downward momentum.",
-            "predicted_range": [
-                149.5,
-                154.8
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$159.20 - $162.80",
-                "todays_actual_price": "$152.54",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "current_price": 705.29,
-            "price_change": 1.79,
-            "price_change_percent": 0.25,
-            "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "SPY remains in a downtrend below both its 20-day and 50-day SMAs, with recent sell-offs on December 10-11 driven by elevated trading volume. Moderate RSI at 57.3 leaves room for further downside testing toward the recent local low near 690 amidst 27.7% annualized volatility.",
-            "predicted_range": [
-                695.0,
-                714.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$692.00 - $712.00",
-                "todays_actual_price": "$705.29",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": 349.17,
-            "price_change": 1.3,
-            "price_change_percent": 0.37,
-            "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "TSLA has experienced a sharp technical breakdown, plunging from its recent peak of $424.76 down to $349.17, well below its 20-day SMA of $384.07. Elevated 20-day annualized volatility of 71.6% combined with persistent selling volume indicates strong downward momentum despite the 14-day RSI resetting to a neutral 51.0.",
-            "predicted_range": [
-                338.5,
-                357.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$336.50 - $358.00",
-                "todays_actual_price": "$349.17",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         }
     ]
 }
