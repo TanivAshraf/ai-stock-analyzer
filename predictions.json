@@ -1,45 +1,133 @@
 {
-    "last_updated": "2026-12-15T15:51:49.298551+00:00",
+    "last_updated": "2026-12-16T09:39:59.650378+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bullish",
+            "confidence": 0.62,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "AAPL has experienced a sharp multi-session drawdown to $332.67, pushing its 14-day RSI into deeply oversold territory at 27.1. Despite recent profit-taking following its historic valuation milestones, resilient iPhone demand metrics suggest a strong likelihood of an imminent mean-reversion bounce.",
+            "predicted_range": [
+                329.5,
+                337.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.78,
+            "primary_driver": "Regulatory",
+            "reasoning": "NVIDIA faces strong headwinds from regulatory scrutiny and restrictions on AI chip exports to key markets like China. Although the 14-day RSI of 21.9 indicates deeply oversold technicals, extreme volatility of 136.4% favors continued downward price discovery.",
+            "predicted_range": [
+                118.5,
+                128.0
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.75,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "MSFT is locked in a steep downtrend from $532 to $428.19, exacerbated by recent Azure outage headlines and broker downgrades citing intensifying competition from Alphabet and Anthropic. While an RSI of 23.8 signals deeply oversold conditions that could trigger short-lived relief, strong negative momentum dominates near-term price action.",
+            "predicted_range": [
+                421.5,
+                434.0
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.73,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "JPMorgan has suffered a sharp multi-week decline with volume expanding on down days, pushing the 14-day RSI into deeply oversold territory at 23.5. News regarding executive succession uncertainty adds fundamental pressure, maintaining downside momentum despite the potential for short-term oversold bounces.",
+            "predicted_range": [
+                288.5,
+                298.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bullish",
+            "confidence": 0.68,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "JNJ has entered deeply oversold territory with a 14-day RSI of 26.5 following a slide from mid-November highs above $284 down to $259.54. This technical oversold signal, combined with positive long-term growth target revisions through 2032, sets up a favorable risk-reward for a mean-reversion bounce.",
+            "predicted_range": [
+                256.2,
+                263.8
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.75,
+            "primary_driver": "Macro/Fed",
+            "reasoning": "ExxonMobil faces strong macro headwinds as falling crude oil prices and medium-term supply glut forecasts triggered a sharp breakdown down to $151.23 on elevated volume. While the 14-day RSI of 33.4 indicates the stock is near oversold territory, strong downside momentum suggests persistent pressure prior to any meaningful technical bounce.",
+            "predicted_range": [
+                148.5,
+                153.25
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.65,
+            "primary_driver": "Macro/Fed",
+            "reasoning": "SPY remains under selling pressure after pulling back to 697.43, with an RSI of 36.2 reflecting weak technical momentum. Caution dominates the market as investors await upcoming wholesale inflation reports amidst elevated 27.3% volatility.",
+            "predicted_range": [
+                688.5,
+                705.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": NaN,
+            "price_change": NaN,
+            "price_change_percent": NaN,
+            "sentiment": "Bearish",
+            "confidence": 0.65,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "Following a sharp sell-off driven by the collapse of SpaceX merger talks, TSLA exhibits weak momentum despite a minor bounce off recent lows near $348. With high annualized volatility of 72.5% and persistent executive headline risk, price action remains vulnerable to further downside pressure.",
+            "predicted_range": [
+                348.0,
+                374.0
+            ],
+            "accuracy_check": null
         }
     ]
 }
