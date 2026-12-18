@@ -1,25 +1,10 @@
 {
-    "last_updated": "2026-12-17T01:59:28.528243+00:00",
+    "last_updated": "2026-12-18T01:06:04.010597+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Neutral",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL is severely oversold with a 14-day RSI of 22.2 following a steep decline from recent peak levels around $358. While broader market pressures on smartphones persist, extreme oversold technical conditions favor short-term price stabilization over further aggressive downside.",
-            "predicted_range": [
-                323.5,
-                332.0
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$329.50 - $337.50",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "NVDA",
@@ -28,15 +13,15 @@
             "price_change": NaN,
             "price_change_percent": NaN,
             "sentiment": "Bearish",
-            "confidence": 0.78,
+            "confidence": 0.7,
             "primary_driver": "Technical Momentum",
-            "reasoning": "Nvidia is locked in a sharp downward trend, breaking below key support down to $119.22 amid heavy volume and negative headlines regarding chip demand concerns. Although a 14-day RSI of 22.6 signals deeply oversold conditions, high annualized volatility (136.7%) and strong bearish momentum suggest continued downside pressure before a meaningful relief rally can materialize.",
+            "reasoning": "NVDA remains in a sharp downtrend characterized by extreme 137.4% annualized volatility, pushing its 14-day RSI into oversold territory at 26.5. While oversold conditions may spark brief mean-reversion attempts, sustained institutional selling and broader semiconductor headwinds reinforce downside risks.",
             "predicted_range": [
-                114.5,
-                123.5
+                117.5,
+                127.8
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$118.50 - $128.00",
+                "yesterdays_predicted_range": "$114.50 - $123.50",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -52,16 +37,16 @@
             "current_price": NaN,
             "price_change": NaN,
             "price_change_percent": NaN,
-            "sentiment": "Bearish",
-            "confidence": 0.75,
+            "sentiment": "Bullish",
+            "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan is undergoing a sharp decline marked by accelerating volume on down days, pushing the 14-day RSI into deeply oversold territory at 21.8. Although extreme oversold conditions increase the likelihood of a temporary mean-reversion bounce, strong negative momentum dominates the near-term technical outlook.",
+            "reasoning": "JPM has experienced a severe drop from its $342 high down to $290, pushing the 14-day RSI into deeply oversold territory at 13.2. A slight price stabilization near $292 indicates potential seller exhaustion, favoring a short-term mean-reversion bounce.",
             "predicted_range": [
-                285.0,
-                295.0
+                287.5,
+                296.8
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$288.50 - $298.50",
+                "yesterdays_predicted_range": "$285.00 - $295.00",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -69,22 +54,7 @@
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.63,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "Johnson & Johnson's 14-day RSI of 25.6 indicates deeply oversold conditions following a steep drop to $255.67, positioning the stock for a potential mean-reversion bounce. Additionally, recently updated long-term growth targets through 2032 provide fundamental support against further capitulation.",
-            "predicted_range": [
-                253.5,
-                259.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$256.20 - $263.80",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "XOM",
