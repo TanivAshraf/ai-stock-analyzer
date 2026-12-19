@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18T01:06:04.010597+00:00",
+    "last_updated": "2026-12-19T00:58:01.147008+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
@@ -9,22 +9,7 @@
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bearish",
-            "confidence": 0.7,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "NVDA remains in a sharp downtrend characterized by extreme 137.4% annualized volatility, pushing its 14-day RSI into oversold territory at 26.5. While oversold conditions may spark brief mean-reversion attempts, sustained institutional selling and broader semiconductor headwinds reinforce downside risks.",
-            "predicted_range": [
-                117.5,
-                127.8
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$114.50 - $123.50",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "MSFT",
@@ -34,22 +19,7 @@
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPM has experienced a severe drop from its $342 high down to $290, pushing the 14-day RSI into deeply oversold territory at 13.2. A slight price stabilization near $292 indicates potential seller exhaustion, favoring a short-term mean-reversion bounce.",
-            "predicted_range": [
-                287.5,
-                296.8
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$285.00 - $295.00",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
