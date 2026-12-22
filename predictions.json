@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19T00:58:01.147008+00:00",
+    "last_updated": "2026-12-22T02:57:08.535306+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
@@ -9,7 +9,18 @@
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 141.44,
+            "price_change": 0.22,
+            "price_change_percent": 0.16,
+            "sentiment": "Bearish",
+            "confidence": 0.68,
+            "primary_driver": "Regulatory",
+            "reasoning": "Despite a recent technical rebound to $141.44 near its 20-day SMA ($140.11), NVDA remains in a broader downtrend well below its 50-day SMA ($172.17) with a weak 39.2 RSI. Fundamental upside is constrained by newly passed Senate export curbs restricting AI chip sales to China, adding severe regulatory headwinds.",
+            "predicted_range": [
+                135.5,
+                145.2
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "MSFT",

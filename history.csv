@@ -616,3 +616,4 @@ date,symbol,actual_price,price_change,price_change_percent,ai_sentiment_for_tomo
 2026-12-17,JNJ,nan,nan,nan,Bullish,0.63,Technical Momentum,253.5,259.5,$256.20 - $263.80,False
 2026-12-18,NVDA,nan,nan,nan,Bearish,0.7,Technical Momentum,117.5,127.8,$114.50 - $123.50,False
 2026-12-18,JPM,nan,nan,nan,Bullish,0.65,Technical Momentum,287.5,296.8,$285.00 - $295.00,False
+2026-12-22,NVDA,141.44,0.22,0.1558,Bearish,0.68,Regulatory,135.5,145.2,N/A,
