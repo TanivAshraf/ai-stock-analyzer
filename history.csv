@@ -624,3 +624,10 @@ date,symbol,actual_price,price_change,price_change_percent,ai_sentiment_for_tomo
 2026-12-23,XOM,nan,nan,nan,Bearish,0.65,Macro/Fed,152.0,158.5,N/A,
 2026-12-23,SPY,nan,nan,nan,Bullish,0.72,Technical Momentum,725.5,737.5,N/A,
 2026-12-23,TSLA,nan,nan,nan,Bullish,0.65,Product/Technology,381.0,404.0,N/A,
+2026-12-24,AAPL,nan,nan,nan,Bullish,0.65,Technical Momentum,337.5,346.0,$337.50 - $346.50,False
+2026-12-24,NVDA,nan,nan,nan,Bearish,0.75,Regulatory,129.5,139.5,N/A,
+2026-12-24,MSFT,nan,nan,nan,Bullish,0.68,Technical Momentum,450.0,467.5,$448.50 - $467.50,False
+2026-12-24,JPM,nan,nan,nan,Bullish,0.68,Technical Momentum,303.0,311.5,$302.50 - $311.50,False
+2026-12-24,JNJ,nan,nan,nan,Bullish,0.65,Technical Momentum,252.0,257.5,$251.50 - $257.50,False
+2026-12-24,XOM,nan,nan,nan,Bearish,0.65,Macro/Fed,154.5,161.0,$152.00 - $158.50,False
+2026-12-24,TSLA,nan,nan,nan,Bullish,0.72,Product/Technology,382.5,404.0,$381.00 - $404.00,False
