@@ -1,159 +1,118 @@
 {
-    "last_updated": "2026-12-26T01:55:54.096907+00:00",
+    "last_updated": "2026-12-29T04:04:40.876489+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": 345.67,
-            "price_change": 3.24,
-            "price_change_percent": 0.95,
+            "current_price": 343.76,
+            "price_change": -1.91,
+            "price_change_percent": -0.55,
             "sentiment": "Bullish",
             "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "AAPL has staged a strong multi-session recovery from mid-December lows around $326, reclaiming its 20-day SMA of $343.42 with a neutral RSI of 49.8 allowing room for further gains. Positive macro sentiment surrounding the holiday Santa rally and bullish analyst calls on AI monetization provide supportive tailwinds.",
+            "primary_driver": "Earnings/Financials",
+            "reasoning": "Apple has demonstrated a strong mean-reversion rebound from mid-December lows of $326.57 back to its 20-day SMA, supported by a neutral RSI of 44.7. Exceptionally strong free cash flow highlights and bullish AI analyst coverage provide strong fundamental backing for continued upward momentum.",
             "predicted_range": [
-                342.5,
-                349.5
+                340.5,
+                347.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$338.50 - $346.50",
-                "todays_actual_price": "$345.67",
+                "yesterdays_predicted_range": "$342.50 - $349.50",
+                "todays_actual_price": "$343.76",
                 "hit": true
             }
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": 141.83,
-            "price_change": 1.02,
-            "price_change_percent": 0.72,
-            "sentiment": "Bullish",
-            "confidence": 0.72,
-            "primary_driver": "Product/Technology",
-            "reasoning": "NVDA has staged a strong rebound from its mid-December trough of $119.22, reclaiming its 20-day SMA ($137.54) with a neutral RSI of 52.3 allowing room for further expansion. Optimism around reported massive chip demand from SpaceX and favorable executive policy on export bills provide strong fundamental backing for continued momentum.",
-            "predicted_range": [
-                137.5,
-                146.5
-            ],
-            "accuracy_check": null
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": 466.63,
-            "price_change": 6.42,
-            "price_change_percent": 1.4,
-            "sentiment": "Bullish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "MSFT has rebounded strongly from its mid-December low near $422, breaking back above its 20-day SMA of $456.63 with consistent positive daily closes. Supported by year-end Santa rally market momentum and a neutral 56.6 RSI, the stock shows solid room for continued short-term recovery.",
-            "predicted_range": [
-                460.5,
-                473.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$451.50 - $468.50",
-                "todays_actual_price": "$466.63",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": 311.5,
-            "price_change": 2.51,
-            "price_change_percent": 0.81,
-            "sentiment": "Bullish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPM has staged a strong short-term recovery off its December 15 low of $290.41, recently reclaiming its 20-day SMA ($309.69) with RSI recovering from near-oversold territory to 43.8. Continued expansion of its blockchain payment services into Japanese banks provides additional fundamental support for steady upward momentum.",
-            "predicted_range": [
-                308.0,
-                315.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$305.50 - $312.50",
-                "todays_actual_price": "$311.50",
-                "hit": true
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": 257.76,
-            "price_change": 1.59,
-            "price_change_percent": 0.62,
+            "current_price": 259.13,
+            "price_change": 1.37,
+            "price_change_percent": 0.53,
             "sentiment": "Bullish",
             "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "JNJ demonstrates strong mean-reversion potential as its 14-day RSI of 28.9 signals deeply oversold conditions, spurring a consecutive multi-day price recovery from the $252.92 low. This technical setup is supported by fundamental tailwinds, including the dismissal of certain Tylenol lawsuit claims and a recently raised long-term outlook.",
+            "reasoning": "JNJ is experiencing a technical mean-reversion bounce from recent low near $252.92, supported by a near-oversold 14-day RSI of 33.1. Positive fundamental drivers, including favorable rulings in Tylenol litigation and a raised long-term outlook, provide additional tailwinds toward testing the 20-day SMA at $260.63.",
             "predicted_range": [
-                255.5,
-                260.2
+                256.8,
+                262.1
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$253.50 - $259.00",
-                "todays_actual_price": "$257.76",
+                "yesterdays_predicted_range": "$255.50 - $260.20",
+                "todays_actual_price": "$259.13",
                 "hit": true
             }
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "current_price": 160.16,
-            "price_change": 0.98,
-            "price_change_percent": 0.62,
+            "current_price": 161.4,
+            "price_change": 1.24,
+            "price_change_percent": 0.77,
             "sentiment": "Bullish",
             "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "XOM has demonstrated strong short-term technical momentum, executing a V-shaped recovery from mid-December lows near $146.63 to reclaim its 20-day SMA at $160.16. Although macro crude volatility remains a headwind, a neutral 14-day RSI of 46.6 provides ample runway for further upside toward resistance.",
+            "reasoning": "XOM has staged a strong V-shaped recovery from its mid-December low of $146.63 to close above its 20-day SMA at $161.40, demonstrating resilient buying interest following the oil price dip. With a neutral 14-day RSI of 48.9, short-term technical momentum favors continued upside toward the 50-day SMA resistance level.",
             "predicted_range": [
-                158.25,
-                162.1
+                159.2,
+                163.8
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$156.80 - $161.20",
-                "todays_actual_price": "$160.16",
+                "yesterdays_predicted_range": "$158.25 - $162.10",
+                "todays_actual_price": "$161.40",
                 "hit": true
             }
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "current_price": 740.23,
-            "price_change": 5.79,
-            "price_change_percent": 0.79,
+            "current_price": 738.58,
+            "price_change": -1.65,
+            "price_change_percent": -0.22,
             "sentiment": "Bullish",
-            "confidence": 0.68,
+            "confidence": 0.73,
             "primary_driver": "Technical Momentum",
-            "reasoning": "SPY exhibits solid short-term momentum, rebounding strongly from mid-December lows near $686 to close at $740.23 with an RSI of 56.6. Although holiday trading volume is light and the 20-day SMA trails the 50-day SMA, price action favors a continued upward drift.",
+            "reasoning": "SPY has demonstrated strong technical momentum, recovering sharply from its mid-December dip to close above both its 20-day and 50-day SMAs at $738.58. With the 14-day RSI at a balanced 59.5 and no major macro news headwind present, the short-term trend remains upward.",
             "predicted_range": [
-                735.5,
-                745.0
+                733.5,
+                743.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$729.50 - $739.20",
-                "todays_actual_price": "$740.23",
-                "hit": false
+                "yesterdays_predicted_range": "$735.50 - $745.00",
+                "todays_actual_price": "$738.58",
+                "hit": true
             }
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": 393.52,
-            "price_change": -0.5,
-            "price_change_percent": -0.13,
+            "current_price": 385.83,
+            "price_change": -7.69,
+            "price_change_percent": -1.95,
             "sentiment": "Bullish",
-            "confidence": 0.68,
+            "confidence": 0.65,
             "primary_driver": "Product/Technology",
-            "reasoning": "TSLA has reclaimed its 20-day and 50-day moving averages following a sharp rebound from $348 lows, consolidating stably around the $393 level. Positive sentiment surrounding product catalysts like the low-cost Cybercab and speculative SpaceX synergies provides upward momentum despite elevated daily volatility.",
+            "reasoning": "Tesla remains technically sound above its 20-day SMA ($384.79) with a healthy 14-day RSI of 60.6 despite a minor holiday volume pullback. Strong sentiment around FSD updates and Cybercab developments continues to bolster buyer confidence.",
             "predicted_range": [
-                385.0,
-                402.0
+                378.5,
+                396.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$385.50 - $403.50",
-                "todays_actual_price": "$393.52",
+                "yesterdays_predicted_range": "$385.00 - $402.00",
+                "todays_actual_price": "$385.83",
                 "hit": true
             }
         }
