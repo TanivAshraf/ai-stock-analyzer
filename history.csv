@@ -651,3 +651,11 @@ date,symbol,actual_price,price_change,price_change_percent,ai_sentiment_for_tomo
 2026-12-29,XOM,161.4,1.24,0.7742,Bullish,0.68,Technical Momentum,159.2,163.8,$158.25 - $162.10,True
 2026-12-29,SPY,738.58,-1.65,-0.2229,Bullish,0.73,Technical Momentum,733.5,743.0,$735.50 - $745.00,True
 2026-12-29,TSLA,385.83,-7.69,-1.9542,Bullish,0.65,Product/Technology,378.5,396.0,$385.00 - $402.00,True
+2026-12-30,AAPL,nan,nan,nan,Neutral,0.62,Macro/Fed,339.5,347.5,$340.50 - $347.50,False
+2026-12-30,NVDA,nan,nan,nan,Neutral,0.65,Regulatory,136.5,145.5,N/A,
+2026-12-30,MSFT,nan,nan,nan,Bearish,0.65,Product/Technology,453.5,471.0,N/A,
+2026-12-30,JPM,nan,nan,nan,Neutral,0.65,Technical Momentum,308.2,314.8,N/A,
+2026-12-30,JNJ,nan,nan,nan,Bullish,0.65,Technical Momentum,256.5,262.0,$256.80 - $262.10,False
+2026-12-30,XOM,nan,nan,nan,Bullish,0.65,Macro/Fed,158.8,163.5,$159.20 - $163.80,False
+2026-12-30,SPY,nan,nan,nan,Bullish,0.72,Technical Momentum,732.5,744.0,$733.50 - $743.00,False
+2026-12-30,TSLA,nan,nan,nan,Bullish,0.65,Earnings/Financials,376.5,397.0,$378.50 - $396.00,False
