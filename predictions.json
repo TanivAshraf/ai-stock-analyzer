@@ -1,25 +1,10 @@
 {
-    "last_updated": "2026-12-31T02:02:56.608831+00:00",
+    "last_updated": "2027-01-01T02:19:56.157402+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Neutral",
-            "confidence": 0.65,
-            "primary_driver": "Macro/Fed",
-            "reasoning": "Despite solid underlying strength and a bounce from mid-December lows near $326, surging global bond yields and geopolitical friction are limiting immediate upside momentum. With the 14-day RSI sitting at a neutral 40.8, AAPL is likely to consolidate around its $343 price point in the short term.",
-            "predicted_range": [
-                339.5,
-                346.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$339.50 - $347.50",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "NVDA",
@@ -27,16 +12,16 @@
             "current_price": NaN,
             "price_change": NaN,
             "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.62,
+            "sentiment": "Bearish",
+            "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "Despite notable YTD tax-loss selling and high 68.9% annualized volatility, NVDA has staged a strong rebound from its mid-December low near $119 back above the $140 level. With the 14-day RSI recovering to a healthy 56.6, short-term technical momentum favors continued consolidation with a modest upward bias.",
+            "reasoning": "NVIDIA has experienced renewed selling pressure down to $136.67 alongside high 68.6% annualized volatility and persistent broader tech weakness. Emerging competitive threats from Google's AI chips and major investor rotation into peers like Broadcom reinforce a cautious near-term outlook.",
             "predicted_range": [
-                135.5,
-                145.2
+                132.5,
+                141.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$136.50 - $145.50",
+                "yesterdays_predicted_range": "$135.50 - $145.20",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -47,16 +32,16 @@
             "current_price": NaN,
             "price_change": NaN,
             "price_change_percent": NaN,
-            "sentiment": "Neutral",
+            "sentiment": "Bullish",
             "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "Microsoft has stabilized near $462 following a sharp rebound from its mid-December lows of $422, reflected in a neutral 14-day RSI of 52.3. While long-term growth prospects remain intact according to Wall Street, lingering concerns over heavy AI spending and macro yield pressures are likely to cap immediate upside.",
+            "reasoning": "MSFT has staged a strong recovery from its mid-December lows around $422 back above $462, supported by a healthy RSI of 65.0. Despite lingering market concerns regarding AI infrastructure expenditures, recent price consolidation near $462 signals steady underlying demand.",
             "predicted_range": [
-                453.5,
-                469.5
+                455.5,
+                468.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$453.50 - $471.00",
+                "yesterdays_predicted_range": "$453.50 - $469.50",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -70,13 +55,13 @@
             "sentiment": "Neutral",
             "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan Chase has consolidated around the $311 level after successfully recovering from a mid-December drawdown to $290.41, supported by a neutral 14-day RSI of 48.3. Despite light headline noise regarding potential credit card rate caps, low trading volume suggests sideways action ahead of upcoming catalysts.",
+            "reasoning": "JPMorgan Chase has stabilized around the $308-$311 region following a strong recovery from its mid-December dip near $290, supported by a healthy 14-day RSI of 56.8. Although potential regulatory headwinds regarding credit card rate caps linger in the news, current price action points toward continued near-term consolidation.",
             "predicted_range": [
-                307.5,
-                314.5
+                304.5,
+                312.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$308.20 - $314.80",
+                "yesterdays_predicted_range": "$307.50 - $314.50",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -87,16 +72,16 @@
             "current_price": NaN,
             "price_change": NaN,
             "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.68,
+            "sentiment": "Neutral",
+            "confidence": 0.65,
             "primary_driver": "Regulatory",
-            "reasoning": "Johnson & Johnson is experiencing a steady technical rebound from its December lows near $253, supported by an oversold RSI of 36.6. Sentiment is further buoyed by positive legal developments, including progress on talc settlements and court dismissals of certain Tylenol lawsuit claims.",
+            "reasoning": "JNJ is consolidating around the $258 level following a pull-back from $275, supported by a neutral 14-day RSI of 52.1. Incremental progress on settling long-standing talc liabilities and favorable Tylenol court decisions provide regulatory relief, though upside momentum remains constrained.",
             "predicted_range": [
-                257.5,
-                262.5
+                255.0,
+                261.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$256.50 - $262.00",
+                "yesterdays_predicted_range": "$257.50 - $262.50",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -104,22 +89,7 @@
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.68,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "XOM has staged a strong V-shaped rebound from its mid-December low of $146.63 back above $162, displaying resilient dip-buying interest despite recent oil price weakness. With the 14-day RSI balanced near 49.3, technical momentum favors continued upward consolidation towards recent local highs.",
-            "predicted_range": [
-                160.5,
-                164.75
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$158.80 - $163.50",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "SPY",
@@ -128,15 +98,15 @@
             "price_change": NaN,
             "price_change_percent": NaN,
             "sentiment": "Bullish",
-            "confidence": 0.72,
+            "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "SPY has shown strong momentum, recovering sharply from mid-December lows near $686 to consolidate cleanly above $736 with a healthy RSI of 56.7. Despite headline noise around regulation and geopolitical signals, the underlying technical structure remains intact for further upside test.",
+            "reasoning": "SPY exhibits strong underlying momentum following a mid-December low, supported by a healthy 14-day RSI of 66.0 that reflects solid buying pressure without entering extreme overbought territory. While geopolitical headlines introduce slight macro uncertainty, technical indicators suggest the index will consolidate near recent highs within its typical volatility range.",
             "predicted_range": [
-                729.5,
-                743.5
+                723.0,
+                737.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$732.50 - $744.00",
+                "yesterdays_predicted_range": "$729.50 - $743.50",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
@@ -148,15 +118,15 @@
             "price_change": NaN,
             "price_change_percent": NaN,
             "sentiment": "Bearish",
-            "confidence": 0.68,
-            "primary_driver": "Regulatory",
-            "reasoning": "Despite an overbought 14-day RSI of 76.7, Tesla's rally has stalled around $384.24 amidst declining volume and seasonal downside risk. Sentiment is further pressured by heightened regulatory risk following the dramatic expansion of a federal investigation into door handle safety across all models.",
+            "confidence": 0.65,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "With a 14-day RSI of 79.1 indicating severely overbought conditions, TSLA faces imminent mean-reversion pressure amplified by an expanding regulatory probe into 3.7 million vehicles. High annualized volatility of 50.1% suggests potential downside testing toward recent consolidation support near $378.",
             "predicted_range": [
-                374.5,
-                391.0
+                378.5,
+                393.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$376.50 - $397.00",
+                "yesterdays_predicted_range": "$374.50 - $391.00",
                 "todays_actual_price": "$nan",
                 "hit": false
             }
