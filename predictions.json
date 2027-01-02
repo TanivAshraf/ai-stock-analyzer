@@ -1,134 +1,141 @@
 {
-    "last_updated": "2027-01-01T02:19:56.157402+00:00",
+    "last_updated": "2027-01-02T02:20:15.729795+00:00",
     "predictions": [
         {
             "symbol": "AAPL",
             "sector": "Tech Hardware",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 337.33,
+            "price_change": -2.65,
+            "price_change_percent": -0.78,
+            "sentiment": "Bearish",
+            "confidence": 0.65,
+            "primary_driver": "Technical Momentum",
+            "reasoning": "AAPL is currently trading below both its 20-day ($340.91) and 50-day ($345.54) moving averages, indicating negative technical momentum alongside a neutral RSI of 45.3. Macro risk-off sentiment on the final trading day of the year further exacerbates short-term selling pressure.",
+            "predicted_range": [
+                332.5,
+                341.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "NVDA",
             "sector": "Semiconductors",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bearish",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "NVIDIA has experienced renewed selling pressure down to $136.67 alongside high 68.6% annualized volatility and persistent broader tech weakness. Emerging competitive threats from Google's AI chips and major investor rotation into peers like Broadcom reinforce a cautious near-term outlook.",
+            "current_price": 134.85,
+            "price_change": -1.82,
+            "price_change_percent": -1.33,
+            "sentiment": "Neutral",
+            "confidence": 0.62,
+            "primary_driver": "Regulatory",
+            "reasoning": "NVDA is consolidating near its 20-day SMA of $134.68 following a sharp recovery from December lows, but upside remains constrained by an ongoing regulatory chip probe. While a 14-day RSI of 58.8 indicates stabilizing momentum, high volatility and macro headwinds favor a neutral range-bound outlook.",
             "predicted_range": [
-                132.5,
-                141.0
+                131.0,
+                138.5
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$135.50 - $145.20",
-                "todays_actual_price": "$nan",
-                "hit": false
+                "yesterdays_predicted_range": "$132.50 - $141.00",
+                "todays_actual_price": "$134.85",
+                "hit": true
             }
         },
         {
             "symbol": "MSFT",
             "sector": "Enterprise Cloud",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
+            "current_price": 457.31,
+            "price_change": -4.86,
+            "price_change_percent": -1.05,
             "sentiment": "Bullish",
             "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "MSFT has staged a strong recovery from its mid-December lows around $422 back above $462, supported by a healthy RSI of 65.0. Despite lingering market concerns regarding AI infrastructure expenditures, recent price consolidation near $462 signals steady underlying demand.",
+            "reasoning": "Microsoft has demonstrated solid technical recovery off its mid-December lows of $422, stabilizing above its 20-day SMA ($452.28) with a healthy 14-day RSI of 60.7. Although macro headwinds and tax-loss harvesting weighed on year-end broad market trading, strong analyst backing for MSFT's enterprise AI outlook provides fundamental support.",
             "predicted_range": [
-                455.5,
-                468.5
+                450.5,
+                464.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$453.50 - $469.50",
-                "todays_actual_price": "$nan",
-                "hit": false
+                "yesterdays_predicted_range": "$455.50 - $468.50",
+                "todays_actual_price": "$457.31",
+                "hit": true
             }
         },
         {
             "symbol": "JPM",
             "sector": "Financials",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Neutral",
-            "confidence": 0.65,
-            "primary_driver": "Technical Momentum",
-            "reasoning": "JPMorgan Chase has stabilized around the $308-$311 region following a strong recovery from its mid-December dip near $290, supported by a healthy 14-day RSI of 56.8. Although potential regulatory headwinds regarding credit card rate caps linger in the news, current price action points toward continued near-term consolidation.",
-            "predicted_range": [
-                304.5,
-                312.5
-            ],
-            "accuracy_check": {
-                "yesterdays_predicted_range": "$307.50 - $314.50",
-                "todays_actual_price": "$nan",
-                "hit": false
-            }
+            "error": "Data or prediction pipeline failure for this session."
         },
         {
             "symbol": "JNJ",
             "sector": "Healthcare",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
+            "current_price": 257.09,
+            "price_change": -0.84,
+            "price_change_percent": -0.33,
             "sentiment": "Neutral",
-            "confidence": 0.65,
+            "confidence": 0.68,
             "primary_driver": "Regulatory",
-            "reasoning": "JNJ is consolidating around the $258 level following a pull-back from $275, supported by a neutral 14-day RSI of 52.1. Incremental progress on settling long-standing talc liabilities and favorable Tylenol court decisions provide regulatory relief, though upside momentum remains constrained.",
+            "reasoning": "JNJ is consolidating around $257 with a neutral RSI of 49.7 after stabilizing from mid-December lows, though it remains below its 50-day SMA of $266.80. Emerging legal clarity around Talc settlements and dismissed Tylenol claims reduces long-term liability overhang, balancing near-term technical weakness.",
             "predicted_range": [
-                255.0,
-                261.5
+                254.5,
+                260.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$257.50 - $262.50",
-                "todays_actual_price": "$nan",
-                "hit": false
+                "yesterdays_predicted_range": "$255.00 - $261.50",
+                "todays_actual_price": "$257.09",
+                "hit": true
             }
         },
         {
             "symbol": "XOM",
             "sector": "Energy",
-            "error": "Data or prediction pipeline failure for this session."
+            "current_price": 163.73,
+            "price_change": 1.92,
+            "price_change_percent": 1.19,
+            "sentiment": "Bullish",
+            "confidence": 0.72,
+            "primary_driver": "Macro/Fed",
+            "reasoning": "ExxonMobil has staged a sharp V-shaped recovery from December lows to close at $163.73 above its 20-day SMA, supported by a healthy 54.1 RSI. Surging crude oil prices driven by escalating geopolitical tensions in the Middle East provide immediate macro momentum for further upside.",
+            "predicted_range": [
+                161.5,
+                166.5
+            ],
+            "accuracy_check": null
         },
         {
             "symbol": "SPY",
             "sector": "Market Index",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
-            "sentiment": "Bullish",
-            "confidence": 0.68,
+            "current_price": 723.41,
+            "price_change": -6.2,
+            "price_change_percent": -0.85,
+            "sentiment": "Bearish",
+            "confidence": 0.65,
             "primary_driver": "Technical Momentum",
-            "reasoning": "SPY exhibits strong underlying momentum following a mid-December low, supported by a healthy 14-day RSI of 66.0 that reflects solid buying pressure without entering extreme overbought territory. While geopolitical headlines introduce slight macro uncertainty, technical indicators suggest the index will consolidate near recent highs within its typical volatility range.",
+            "reasoning": "SPY has experienced a short-term retracement from its recent peak of $740.23 down to $723.41, with selling pressure accelerating on expanding volume toward the 20-day SMA support near $720.61. Despite a moderate 14-day RSI of 61.7, the 20-day SMA remaining below the 50-day SMA reinforces underlying overhead resistance and short-term downside momentum.",
             "predicted_range": [
-                723.0,
-                737.0
+                716.5,
+                728.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$729.50 - $743.50",
-                "todays_actual_price": "$nan",
-                "hit": false
+                "yesterdays_predicted_range": "$723.00 - $737.00",
+                "todays_actual_price": "$723.41",
+                "hit": true
             }
         },
         {
             "symbol": "TSLA",
             "sector": "Consumer Disc.",
-            "current_price": NaN,
-            "price_change": NaN,
-            "price_change_percent": NaN,
+            "current_price": 389.99,
+            "price_change": 2.45,
+            "price_change_percent": 0.63,
             "sentiment": "Bearish",
-            "confidence": 0.65,
+            "confidence": 0.68,
             "primary_driver": "Technical Momentum",
-            "reasoning": "With a 14-day RSI of 79.1 indicating severely overbought conditions, TSLA faces imminent mean-reversion pressure amplified by an expanding regulatory probe into 3.7 million vehicles. High annualized volatility of 50.1% suggests potential downside testing toward recent consolidation support near $378.",
+            "reasoning": "Despite a recent rebound to $389.98, TSLA's 14-day RSI of 79.9 signals severely overbought technical conditions vulnerable to a mean-reversion pullback. Downside risk is amplified by an expanded regulatory safety probe into 3.7 million vehicles alongside broader market risk-off sentiment.",
             "predicted_range": [
                 378.5,
-                393.0
+                394.0
             ],
             "accuracy_check": {
-                "yesterdays_predicted_range": "$374.50 - $391.00",
-                "todays_actual_price": "$nan",
-                "hit": false
+                "yesterdays_predicted_range": "$378.50 - $393.00",
+                "todays_actual_price": "$389.99",
+                "hit": true
             }
         }
     ]
